@@ -24,7 +24,7 @@ namespace SistemaDePacientes
             Console.WriteLine("2. Listar pacientes");
             Console.WriteLine("3. Eliminar Paciente");
             Console.WriteLine("4. Buscar por Id");
-            Console.WriteLine("5. Salir");
+            Console.WriteLine("5. Salir del sistema");
             Console.WriteLine("Selecciona una opcion:");
             
             if(int.TryParse(Console.ReadLine(), out int option))
