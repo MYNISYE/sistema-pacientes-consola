@@ -18,7 +18,7 @@ namespace SistemaDePacientes
             while (continuar)
             {
             Console.Clear();
-            Console.WriteLine("Bienvenido al sistema");
+            Console.WriteLine("Bienvenido al sistema hospitalario");
             Console.WriteLine("Seleccione una opcion: ");
             Console.WriteLine("1. Registrar paciente");
             Console.WriteLine("2. Listar pacientes");
